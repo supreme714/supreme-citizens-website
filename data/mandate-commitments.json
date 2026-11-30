@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_reviewed": "2026-11-23",
+  "last_reviewed": "2026-11-30",
   "entries": [
     {
       "id": "2024-trump-tips",
@@ -102,6 +102,23 @@
       "commitment_date": "2020-09-25",
       "action_date": "2020-11-27",
       "action_date_description": "CMS interim final rule published; subsequently enjoined before implementation and rescinded",
+      "election_year": 2020
+    },
+    {
+      "id": "2020-biden-vawa-reauthorization",
+      "official": "Joseph R. Biden, Jr.",
+      "office": "President",
+      "election_cycle": "2020 presidential election",
+      "topic": "Domestic violence prevention and survivor services",
+      "commitment": "Push Congress to pass Violence Against Women Act reauthorization legislation",
+      "status": "Outcome documented",
+      "context": "In a September 13, 2020 candidate statement Biden pledged to immediately push Congress to pass VAWA reauthorization. On March 15, 2022, he signed the Consolidated Appropriations Act, 2022, including Division W, the bipartisan VAWA reauthorization through 2027. The law expands survivor services and tribal jurisdiction. This documents enactment of reauthorization, not the timing of initial advocacy, adoption of every campaign proposal, or measured reductions in violence. Senate account: https://www.judiciary.senate.gov/press/dem/releases/senate-passes-bipartisan-violence-against-women-act-reauthorization",
+      "source_url": "https://www.presidency.ucsb.edu/documents/statement-vice-president-joe-biden-the-anniversary-the-violence-against-women-act-and-the",
+      "action_url": "https://www.justice.gov/archives/opa/pr/justice-department-applauds-reauthorization-violence-against-women-act",
+      "reviewed_on": "2026-11-30",
+      "commitment_date": "2020-09-13",
+      "action_date": "2022-03-15",
+      "action_date_description": "Bipartisan VAWA reauthorization enacted as Division W of Public Law 117-103",
       "election_year": 2020
     },
     {
