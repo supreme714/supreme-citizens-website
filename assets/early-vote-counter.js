@@ -48,13 +48,13 @@
     section.querySelector('.early-vote-disclaimer').textContent='Historical early-voting snapshot from Nov. 1, not a final 2026 nationwide vote count. Election Day and later-counted ballots are not included; state reporting and certification continue.';
   }
   if(electionOver){
-    section.querySelector('.early-vote-total').textContent='123,167,884';
+    section.querySelector('.early-vote-total').textContent='122,819,744';
     section.querySelector('.early-vote-total-label').textContent='ESTIMATED BALLOTS CAST NATIONWIDE';
     var stats=section.querySelectorAll('.early-vote-stat');
-    stats[0].innerHTML='<strong>48.96%</strong><span>ESTIMATED ELIGIBLE-VOTER TURNOUT</span>';
+    stats[0].innerHTML='<strong>48.82%</strong><span>ESTIMATED ELIGIBLE-VOTER TURNOUT</span>';
     stats[1].innerHTML='<strong>PRELIMINARY</strong><span>NOT YET CERTIFIED</span>';
     stats[2].innerHTML='<strong>2026</strong><span>GENERAL ELECTION</span>';
-    section.querySelector('.early-vote-meta').innerHTML='Source: <a href="https://election.lab.ufl.edu/2026-general-election-turnout/" target="_blank" rel="noopener noreferrer">University of Florida Election Lab — 2026 General Election Turnout</a> · Source updated Nov. 14, 2026 at 12:30 a.m. · Reviewed Nov. 22, 2026.<span class="early-vote-disclaimer">Estimated nationwide ballots and voting-eligible population turnout from UF Election Lab. The downloadable UF estimates changed from 123,540,000 (v0.2) to 123,167,884 (v0.3), a decrease of 372,116. <a href="https://election.lab.ufl.edu/dataset/2026-general-election-turnout-rates-v0-2/">Earlier dataset (v0.2)</a> · <a href="https://election.lab.ufl.edu/dataset/2026-general-election-turnout-rates-v0-3/">Current dataset (v0.3)</a>. Totals remain preliminary while reporting and certification continue.</span>';
+    section.querySelector('.early-vote-meta').innerHTML='Source: <a href="https://election.lab.ufl.edu/2026-general-election-turnout/" target="_blank" rel="noopener noreferrer">University of Florida Election Lab — 2026 General Election Turnout</a> · Source page updated Dec. 6, 2026.<span class="early-vote-disclaimer">The UF Election Lab’s <a href="https://election.lab.ufl.edu/data-downloads/turnoutdata/Turnout_2026G_v0.3.csv">downloadable dataset</a> estimates nationwide turnout using state reports and estimates where needed. The previous snapshot showed 123,167,884 ballots.</span>';
   }
   countdown.insertAdjacentElement('afterend',section);
   // Reuse the homepage results so both panels show the same snapshot.
@@ -83,7 +83,7 @@
           <p class="sc-result-note">218 seats needed for a majority · 435 total</p>
           <div class="sc-result-row"><span>Democratic seats called</span><strong class="sc-dem">${seat('house-dem')}</strong></div>
           <div class="sc-result-row"><span>Republican seats called</span><strong class="sc-rep">${seat('house-rep')}</strong></div>
-          <div class="sc-result-row"><span>Uncalled races</span><strong>${seat('house-uncalled')}</strong></div>
+          <div class="sc-result-row"><span>Seats pending Louisiana runoffs</span><strong>${seat('house-uncalled')}</strong></div>
         </article>
         <article class="sc-result-card" aria-label="Senate results">
           <h3>U.S. Senate</h3>
@@ -95,7 +95,7 @@
           <p class="sc-result-note"><strong>${seat('senate-caucus')} in the Democratic caucus</strong>, including both independents.</p>
         </article>
       </div>
-      <p class="sc-result-note" style="text-align:center">Source <a href="${source.href}">Referandom</a> as of <time datetime="${snapshot.dateTime}">${snapshot.textContent}</time>.</p>
+      <p class="sc-result-note" style="text-align:center">Source <a href="${source.href}">Ballotpedia</a> · Checked <time datetime="${snapshot.dateTime}">${snapshot.textContent}</time>.</p>
     </div></div>`;
     section.insertAdjacentElement('afterend',congress);
   }
