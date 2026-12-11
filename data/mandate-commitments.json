@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_reviewed": "2026-11-30",
+  "last_reviewed": "2026-12-02",
   "entries": [
     {
       "id": "2024-trump-tips",
@@ -205,6 +205,37 @@
       "action_date": "2021-12-27",
       "action_date_description": "FY2022 National Defense Authorization Act signed into law with a related, distinct expansion of military parental leave",
       "election_year": 2016
+    },
+    {
+      "office": "President",
+      "election_cycle": "2004 U.S. presidential election",
+      "election_year": 2004,
+      "commitment_date": "2004-10-13",
+      "reviewed_on": "2026-12-02",
+      "source_url": "https://debates.org/voter-education/debate-transcripts/october-13-2004-debate-transcript/",
+      "id": "2004-bush-social-security-accounts",
+      "official": "George W. Bush",
+      "topic": "Social Security",
+      "commitment": "Allow younger workers to put some of their money into personal savings accounts; work with both parties on reform.",
+      "status": "Related action identified",
+      "context": "In the October 13 debate Bush advocated personal accounts and identified reform as a second-term priority. He won 286 electoral votes (https://www.archives.gov/electoral-college/2004). On February 2, 2005 he advocated reform in the State of the Union, followed by public outreach documented at https://www.ssa.gov/history/gwbushstmts5.html. SSA's historical account confirms that major proposed reforms were not enacted during his second term, which ended January 20, 2009. Statutory changes required Congress; advocacy is not implementation, and projected returns are not observed outcomes.",
+      "action_url": "https://www.ssa.gov/history/gwbushstmts5.html",
+      "action_date": "2005-02-02",
+      "action_date_description": "State of the Union advocacy for Social Security reform; no major reform enacted during second term (https://www.ssa.gov/history/briefhistory3.html)."
+    },
+    {
+      "office": "President",
+      "election_cycle": "2004 U.S. presidential election",
+      "election_year": 2004,
+      "commitment_date": "2004-10-13",
+      "reviewed_on": "2026-12-02",
+      "source_url": "https://debates.org/voter-education/debate-transcripts/october-13-2004-debate-transcript/",
+      "id": "2004-kerry-minimum-wage",
+      "official": "John Kerry",
+      "topic": "Federal minimum wage",
+      "commitment": "Raise the federal minimum wage over several years to $7 an hour.",
+      "status": "Documented commitment",
+      "context": "In the October 13 debate Kerry advocated a phased increase to $7. He lost the presidential election (251 electoral votes; https://www.archives.gov/electoral-college/2004), so there was no Kerry presidential term to assess. A statutory increase required Congress. On May 25, 2007, under President Bush, Public Law 110-28 established phased increases to $5.85 in July 2007, $6.55 in July 2008 and $7.25 in July 2009 (https://www.congress.gov/110/plaws/publ28/PLAW-110publ28.pdf). This is contextual policy history, not fulfillment by Kerry as president. His separate Senate role is not evaluated in this entry."
     }
   ],
   "date_field_notes": {
